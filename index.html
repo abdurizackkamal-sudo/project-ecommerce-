@@ -1,0 +1,1171 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <title>Home</title>
+    <style>
+      html, body{
+        overflow-x: hidden;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        color: #fff;
+      }
+
+      .wrapper {
+        background: #3b5d50;
+      }
+      .head {
+        width: 80%;
+        margin: auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 50px 20px;
+      }
+      h1 {
+        font-size: 40px;
+      }
+      nav {
+        font-size: 25px;
+      }
+      nav a {
+        margin-left: 35px;
+        text-decoration: none;
+        position: relative;
+        color: #fff;
+        font-weight: 500;
+      }
+      .active::after {
+        content: "";
+        background-color: chocolate;
+        width: 60px;
+        height: 5px;
+        position: absolute;
+        top: 82px;
+        right: 976px;
+      }
+      .image img {
+        width: 38px;
+      }
+
+      /* hero */
+
+      .main {
+        width: 80%;
+        margin: 70px auto;
+        display: grid;
+        grid-template-columns: repeat(2, 2fr);
+      }
+      .left {
+        padding: 20px 40px;
+      }
+      .left h1 {
+        font-size: 50px;
+        margin-bottom: 30px;
+      }
+      .left p {
+        font-size: 18px;
+        color: rgb(224, 211, 211);
+        margin-bottom: 25px;
+      }
+      .buttons {
+        display: flex;
+        gap: 20px;
+      }
+
+      .btn {
+        padding: 14px 28px;
+        border-radius: 15px;
+        font-weight: 600;
+        margin-top: 20px;
+        gap: 20px;
+      }
+
+      .primary {
+        background: #f9bf29;
+        border: none;
+        color: white;
+      }
+
+      .outline {
+        background-color: rgb(64, 162, 64);
+        border: 2px solid #0f172a;
+        background: none;
+      }
+      .right {
+        /* position: absolute; */
+        right: 0;
+        top: 100px;
+        /* padding: 60px 0px 0px 0px; */
+      }
+      .right img {
+        width: 100%;
+      }
+      .craft {
+        display: flex;
+        width: 80%;
+        margin: auto;
+        padding: 40px 0px;
+      }
+      .sub-txt {
+        color: #0f172a;
+        width: 25%;
+        padding: 20px 10px;
+      }
+      .sub-txt h1 {
+        font-size: 50px;
+        margin-bottom: 15px;
+      }
+      .sub-txt p {
+        font-size: 20px;
+        margin-bottom: 20px;
+        color: gray;
+        line-height: 1.6;
+      }
+      .right-img {
+        width: 75%;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        padding: 20px 10;
+        color: #0f172a;
+        text-align: center;
+      }
+      img {
+        width: 100%;
+      }
+      .right-img p {
+        font-size: 25px;
+        color: black;
+        font-weight: 600;
+        margin-bottom: 20px;
+      }
+      .right-img span {
+        font-size: 25px;
+        color: black;
+        font-weight: 600;
+      }
+      .sub-txt button {
+        background-color: #0f172a;
+        color: #fff;
+        border-radius: 15px;
+        padding: 15px 20px;
+        border: none;
+        font-weight: 600;
+        font-size: 20px;
+      }
+      .why-choose {
+        padding: 80px 0;
+      }
+
+      .container {
+        width: 90%;
+        margin: auto;
+        display: grid;
+        grid-template-columns: 1.1fr 1fr;
+        gap: 60px;
+        align-items: center;
+      }
+
+      /* LEFT */
+      .left h2 {
+        font-size: 38px;
+        font-weight: 600;
+        margin-bottom: 15px;
+        color: #111;
+      }
+
+      .intro {
+        color: #666;
+        max-width: 520px;
+        line-height: 1.6;
+        margin-bottom: 50px;
+      }
+
+      .features {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+      }
+
+      .feature h4 {
+        margin: 15px 0 10px;
+        font-size: 16px;
+        color: #111;
+        font-weight: 600;
+      }
+
+      .feature p {
+        font-size: 14px;
+        color: #777474;
+        line-height: 1.6;
+      }
+
+      .icon {
+        width: 48px;
+        height: 48px;
+        background: #646565;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .icon svg {
+        width: 22px;
+        height: 22px;
+      }
+
+      /* RIGHT */
+      .right {
+        position: relative;
+      }
+
+      .right img {
+        width: 100%;
+        border-radius: 20px;
+        display: block;
+        /* height: 600px;
+        object-fit: cover; */
+      }
+
+      .dots {
+        position: absolute;
+        top: -30px;
+        left: -30px;
+        width: 140px;
+        height: 140px;
+        background-image: radial-gradient(#f2b705 3px, transparent 3px);
+        background-size: 20px 20px;
+        z-index: -1;
+      }
+      .interior {
+        padding: 120px 0;
+      }
+
+      .container {
+        width: 80%;
+        margin: 40px auto;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 70px;
+        align-items: center;
+      }
+
+      /* LEFT SIDE */
+      .images {
+        position: relative;
+        height: 520px;
+      }
+
+      .img {
+        border-radius: 20px;
+        object-fit: cover;
+      }
+
+      .big {
+        width: 70%;
+        height: 100%;
+      }
+
+      .small-top {
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 38%;
+        height: 45%;
+      }
+
+      .small-bottom {
+        position: absolute;
+        bottom: -40px;
+        left: 45%;
+        width: 45%;
+        height: 55%;
+      }
+
+      /* DOTS */
+      .dots {
+        position: absolute;
+        top: -35px;
+        left: -35px;
+        width: 150px;
+        height: 150px;
+        background-image: radial-gradient(#2f6f66 3px, transparent 3px);
+        background-size: 20px 20px;
+        z-index: -1;
+      }
+
+      /* RIGHT SIDE */
+      .content h2 {
+        font-size: 36px;
+        margin-bottom: 20px;
+        color: #111;
+      }
+
+      .desc {
+        color: #666;
+        line-height: 1.7;
+        margin-bottom: 30px;
+        max-width: 500px;
+      }
+
+      .list {
+        display: flex;
+        gap: 40px;
+        margin-bottom: 35px;
+      }
+
+      .list ul {
+        list-style: none;
+      }
+
+      .list li {
+        position: relative;
+        padding-left: 22px;
+        font-size: 14px;
+        color: #555;
+        margin-bottom: 15px;
+      }
+
+      .list li::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 7px;
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        border: 2px solid #2f6f66;
+      }
+
+      /* BUTTON */
+      button {
+        background: #222;
+        color: #fff;
+        border: none;
+        padding: 14px 32px;
+        border-radius: 30px;
+        font-size: 15px;
+        cursor: pointer;
+      }
+      .chair {
+        padding: 50px 0;
+        color: #0f172a;
+      }
+
+      .chair .container {
+        width: 80%;
+        max-width: 1200px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 40px;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+
+      .card {
+        display: flex;
+        align-items: center;
+        border-radius: 12px;
+        padding: 20px;
+        min-width: 300px;
+        max-width: 400px;
+      }
+
+      .card img {
+        width: 90px;
+        height: auto;
+        object-fit: cover;
+        margin-right: 20px;
+        border-radius: 20px;
+        background: #e6f2f8;
+      }
+
+      .text-block h3 {
+        font-size: 18px;
+        font-weight: 600;
+        margin: 0 0 8px 0;
+        color: #0f172a;
+      }
+
+      .text-block p {
+        font-size: 14px;
+        color: #6b7280;
+        margin: 0 0 12px 0;
+        line-height: 1.5;
+      }
+
+      .read-more {
+        font-size: 14px;
+        color: #0f172a;
+        text-decoration: none;
+        font-weight: 500;
+      }
+
+      .read-more:hover {
+        text-decoration: underline;
+      }
+      .animation {
+        padding: 50px;
+        color: #0f172a;
+      }
+      .animation .container {
+        width: 80%;
+        margin: auto;
+        padding: 0px 20px;
+        margin-left: 25%;
+      }
+      .text-box {
+        max-width: 600px;
+        margin: auto;
+        padding: 30px;
+        text-align: center;
+        font-family: sans-serif;
+      }
+
+      .text-box h2 {
+        text-transform: uppercase;
+        font-size: 24px;
+        margin-bottom: 15px;
+      }
+
+      .text-box p {
+        font-size: 16px;
+        line-height: 1.6;
+        color: #444;
+      }
+
+      .profile {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        margin-top: 30px;
+        flex-direction: column;
+      }
+
+      .profile img {
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 2px solid #ccc;
+      }
+
+      .profile h4 {
+        margin: 0;
+        font-size: 18px;
+        color: #222;
+        text-transform: capitalize;
+      }
+
+      .profile p {
+        margin: 0;
+        font-size: 14px;
+        color: #888;
+      }
+      .posts {
+        width: 80%;
+        margin: 80px auto;
+        color: #000;
+      }
+
+      .section-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 40px;
+      }
+
+      .section-header h2 {
+        font-size: 32px;
+        font-weight: 600;
+      }
+
+      .section-header a {
+        font-size: 14px;
+        color: #000;
+        text-decoration: underline;
+      }
+
+      .blog-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+      }
+
+      .blog-card {
+        background: transparent;
+      }
+      .blog-image {
+        width: 100%;
+        height: 260px;
+        border-radius: 20px;
+        overflow: hidden;
+        margin-bottom: 18px;
+      }
+
+      .blog-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+
+      .blog-card h3 {
+        font-size: 18px;
+        font-weight: 600;
+        margin-bottom: 8px;
+      }
+
+      .blog-meta {
+        font-size: 14px;
+        color: #555;
+      }
+      .color {
+        background-color: #f5f5f5;
+      }
+      /* footer */
+      .footer {
+        padding: 80px 100px 30px;
+        width: 80%;
+        margin: 50px 0px auto;
+        position: relative;
+      }
+
+      /* TOP SECTION */
+      .footer-top {
+        display: grid;
+        grid-template-columns: 2fr 2fr 1fr;
+        gap: 60px;
+        align-items: start;
+      }
+
+      /* LEFT */
+      .newsletter span {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: #2f5d50;
+        font-weight: 500;
+        margin-bottom: 15px;
+      }
+
+      .newsletter-form {
+        display: flex;
+        gap: 12px;
+      }
+
+      .newsletter-form input {
+        padding: 14px;
+        border-radius: 10px;
+        border: 1px solid #ddd;
+        width: 200px;
+      }
+
+      .newsletter-form button {
+        background: #2f5d50;
+        border: none;
+        color: white;
+        padding: 14px 18px;
+        border-radius: 10px;
+        cursor: pointer;
+      }
+
+      .logo {
+        font-size: 36px;
+        margin-top: 40px;
+        color: #2f5d50;
+      }
+
+      .logo span {
+        color: #f9bf29;
+      }
+
+      .desc {
+        max-width: 420px;
+        margin: 20px 0;
+        line-height: 1.8;
+        color: #666;
+      }
+
+      .social {
+        display: flex;
+        gap: 12px;
+      }
+
+      .social i {
+        background: #e6ebe8;
+        padding: 12px;
+        border-radius: 50%;
+        color: #2f5d50;
+        cursor: pointer;
+      }
+
+      /* LINKS */
+      .footer-links {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 40px;
+      }
+
+      .footer-links ul {
+        list-style: none;
+      }
+
+      .footer-links li {
+        margin-bottom: 12px;
+        color: #444;
+        cursor: pointer;
+      }
+
+      /* IMAGE */
+      .footer-image img {
+        width: 100%;
+        max-width: 320px;
+        position: absolute;
+        top: 0;
+      }
+
+      /* BOTTOM */
+      .footer-bottom {
+        border-top: 1px solid #ddd;
+        margin-top: 60px;
+        padding-top: 20px;
+        display: flex;
+        justify-content: space-between;
+        color: #777;
+        font-size: 14px;
+      }
+
+      .bottom-links a {
+        margin-left: 20px;
+        text-decoration: none;
+        color: #777;
+      }
+
+      @media (max-width: 480px) {
+
+  /* GENERAL */
+  h1 {
+    font-size: 26px;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  /* HEADER */
+  .head {
+    width: 100%;
+    padding: 25px 15px;
+  }
+
+  nav {
+    font-size: 18px;
+  }
+
+  nav a {
+    margin: 6px;
+  }
+
+  /* HERO */
+  .main {
+    width: 100%;
+    margin: 40px auto;
+  }
+
+  .left h1 {
+    font-size: 28px;
+  }
+
+  .left p {
+    font-size: 15px;
+  }
+
+  .buttons {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  /* CRAFT */
+  .sub-txt h1 {
+    font-size: 30px;
+  }
+
+  .sub-txt p {
+    font-size: 16px;
+  }
+
+  .right-img {
+    grid-template-columns: 1fr;
+  }
+
+  .right-img p,
+  .right-img span {
+    font-size: 18px;
+  }
+
+  /* WHY CHOOSE */
+  .left h2,
+  .content h2 {
+    font-size: 26px;
+  }
+
+  .intro,
+  .desc {
+    font-size: 15px;
+  }
+
+  /* INTERIOR LIST */
+  .list {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  /* CHAIRS */
+  .card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .card img {
+    margin: 0 0 15px 0;
+  }
+
+  /* ANIMATION */
+  .animation .container {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .text-box {
+    padding: 20px 10px;
+  }
+
+  /* BLOG */
+  .section-header {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .section-header h2 {
+    font-size: 24px;
+  }
+
+  /* FOOTER */
+  .newsletter-form {
+    flex-direction: column;
+  }
+
+  .newsletter-form input,
+  .newsletter-form button {
+    width: 100%;
+  }
+
+  .footer-links {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .bottom-links a {
+    display: block;
+    margin: 8px 0;
+  }
+}
+
+    </style>
+  </head>
+  <body>
+    <div class="wrapper">
+      <header class="head">
+        <h1>furni.</h1>
+        <nav>
+          <a class="active" href="index.html">Home</a>
+          <a href="shop.html">shop</a>
+          <a href="about.html">About us</a>
+          <a href="service.html">service</a>
+        </nav>
+        <div class="image">
+          <img
+            src="https://cdn-icons-png.flaticon.com/128/15494/15494722.png"
+            alt=""
+          />
+          <img
+            src="https://cdn-icons-png.flaticon.com/128/3144/3144456.png"
+            alt=""
+          />
+        </div>
+      </header>
+      <!-- hero -->
+      <section class="con">
+        <div class="main">
+          <div class="left">
+            <h1>modern interior design studio</h1>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi
+              alias, odit asperiores modi ea aspernatur quo illo aperiam itaque
+              cumque placeat doloribus accusantium laboriosam blanditiis quis
+              soluta, iste recusandae quaerat!
+            </p>
+
+            <div class="button">
+              <button class="btn primary">Shop Now</button>
+              <button class="btn outline">Explore</button>
+            </div>
+          </div>
+
+          <div class="right">
+            <img src="/large project/image/couch.png" alt="" />
+          </div>
+        </div>
+      </section>
+    </div>
+    <section class="craft">
+      <div class="sub-txt">
+        <h1>crafted with excellent material</h1>
+        <p>
+          Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet velit.
+          Aliquam vulputate velit imperdiet dolor tempor tristique.
+        </p>
+        <button>Explore</button>
+      </div>
+      <div class="right-img">
+        <div class="img1">
+          <img src="/large project/image/product-1.png" alt="" />
+          <p>nordic chair</p>
+          <span>$60.00</span>
+        </div>
+        <div class="img1">
+          <img src="/large project/image/product-2.png" alt="" />
+          <p>nordic chair</p>
+          <span>$80.00</span>
+        </div>
+        <div class="img1">
+          <img src="/large project/image/product-3.png" alt="" />
+          <p>nordic chair</p>
+          <span>$40.50</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- why choose -->
+    <section class="why-choose">
+      <div class="container">
+        <!-- LEFT CONTENT -->
+        <div class="left">
+          <h2>Why Choose Us</h2>
+          <p class="intro">
+            Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet
+            velit. Aliquam vulputate velit imperdiet dolor tempor tristique.
+          </p>
+
+          <div class="features">
+            <div class="feature">
+              <div class="icon">
+                <i class="fa-regular fa-truck"></i>
+              </div>
+              <h4>Fast & Free Shipping</h4>
+              <p>
+                Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet
+                velit. Aliquam vulputate.
+              </p>
+            </div>
+
+            <div class="feature">
+              <div class="icon">
+                <i class="fa-solid fa-shop"></i>
+              </div>
+              <h4>Easy to Shop</h4>
+              <p>
+                Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet
+                velit. Aliquam vulputate.
+              </p>
+            </div>
+
+            <div class="feature">
+              <div class="icon">
+                <i class="fa-solid fa-bell-concierge"></i>
+              </div>
+              <h4>24/7 Support</h4>
+              <p>
+                Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet
+                velit. Aliquam vulputate.
+              </p>
+            </div>
+
+            <div class="feature">
+              <div class="icon">
+                <i class="fa-solid fa-arrows-rotate"></i>
+              </div>
+              <h4>Hassle Free Returns</h4>
+              <p>
+                Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet
+                velit. Aliquam vulputate.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT IMAGE -->
+        <div class="right">
+          <div class="dots"></div>
+          <img
+            src="/large project/image/why-choose-us-img.jpg"
+            alt="Interior"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- what we Do -->
+    <section class="interior">
+      <div class="container">
+        <!-- LEFT IMAGES -->
+        <div class="images">
+          <div class="dots"></div>
+
+          <img
+            src="/large project/image/img-grid-1.jpg"
+            class="img big"
+            alt=""
+          />
+          <img
+            src="/large project/image/img-grid-2.jpg"
+            class="img small-top"
+            alt=""
+          />
+          <img
+            src="/large project/image/img-grid-3.jpg"
+            class="img small-bottom"
+            alt=""
+          />
+        </div>
+
+        <!-- RIGHT CONTENT -->
+        <div class="content">
+          <h2>We Help You Make Modern Interior Design</h2>
+
+          <p class="desc">
+            Donec facilisis quam ut purus rutrum lobortis. Donec vitae odio quis
+            nisl dapibus malesuada. Nullam ac aliquet velit. Aliquam vulputate
+            velit imperdiet dolor tempor tristique. Pellentesque habitant morbi
+            tristique senectus et netus et malesuada.
+          </p>
+
+          <div class="list">
+            <ul>
+              <li>Donec vitae odio quis nisl dapibus malesuada</li>
+              <li>Donec vitae odio quis nisl dapibus malesuada</li>
+            </ul>
+            <ul>
+              <li>Donec vitae odio quis nisl dapibus malesuada</li>
+              <li>Donec vitae odio quis nisl dapibus malesuada</li>
+            </ul>
+          </div>
+
+          <button>Explore</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- chair -->
+    <section class="chair">
+      <div class="container">
+        <!-- Card 1 -->
+        <div class="card">
+          <img src="/large project/image/product-1.png" alt="Nordic Chair" />
+          <div class="text-block">
+            <h3>Nordic Chair</h3>
+            <p>
+              Donec facilisis quam ut purus rutrum lobortis. Donec vitae odio
+            </p>
+            <a href="#" class="read-more">Read More</a>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card">
+          <img
+            src="/large project/image/product-2.png"
+            alt="Kruzo Aero Chair"
+          />
+          <div class="text-block">
+            <h3>Kruzo Aero Chair</h3>
+            <p>
+              Donec facilisis quam ut purus rutrum lobortis. Donec vitae odio
+            </p>
+            <a href="#" class="read-more">Read More</a>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card">
+          <img src="/large project/image/product-3.png" alt="Ergonomic Chair" />
+          <div class="text-block">
+            <h3>Ergonomic Chair</h3>
+            <p>
+              Donec facilisis quam ut purus rutrum lobortis. Donec vitae odio
+            </p>
+            <a href="#" class="read-more">Read More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- animatoin -->
+    <section class="animation">
+      <div class="container">
+        <div class="text-box">
+          <h2>testimonials</h2>
+          <p>
+            “Donec facilisis quam ut purus rutrum lobortis. Donec vitae odio
+            quis nisl dapibus malesuada. Nullam ac aliquet velit. Aliquam
+            vulputate velit imperdiet dolor tempor tristique. Pellentesque
+            habitant morbi tristique senectus et netus et malesuada fames ac
+            turpis egestas. Integer convallis volutpat dui quis scelerisque.”
+          </p>
+
+          <div class="profile">
+            <img src="/large project/image/person-1.png" alt="" />
+            <h4>maria jones</h4>
+            <p>CEO, Co-Founder, XYZ Inc.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- blog -->
+    <section class="posts">
+      <div class="section-header">
+        <h2>Recent Blog</h2>
+        <a href="#">View All Posts</a>
+      </div>
+
+      <div class="blog-grid">
+        <div class="blog-card">
+          <div class="blog-image">
+            <img src="/large project/image/post-1.jpg" alt="Blog 1" />
+          </div>
+          <h3>First Time Home Owner Ideas</h3>
+          <p class="blog-meta">by Kristin Watson on Dec 19, 2021</p>
+        </div>
+
+        <div class="blog-card">
+          <div class="blog-image">
+            <img src="/large project/image/post-2.jpg" alt="Blog 2" />
+          </div>
+          <h3>How To Keep Your Furniture Clean</h3>
+          <p class="blog-meta">by Robert Fox on Dec 15, 2021</p>
+        </div>
+
+        <div class="blog-card">
+          <div class="blog-image">
+            <img src="/large project/image/post-3.jpg" alt="Blog 3" />
+          </div>
+          <h3>Small Space Furniture Apartment Ideas</h3>
+          <p class="blog-meta">by Kristin Watson on Dec 12, 2021</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- footer -->
+    <section class="color">
+      <footer class="footer">
+        <!-- TOP -->
+        <div class="footer-top">
+          <!-- LEFT -->
+          <div class="footer-left">
+            <div class="newsletter">
+              <span
+                ><i class="fa-regular fa-envelope"></i> Subscribe to
+                Newsletter</span
+              >
+              <div class="newsletter-form">
+                <input type="text" placeholder="Enter your name" />
+                <input type="email" placeholder="Enter your email" />
+                <button><i class="fa-solid fa-paper-plane"></i></button>
+              </div>
+            </div>
+
+            <h2 class="logo">Furni<span>.</span></h2>
+
+            <p class="desc">
+              Donec facilisis quam ut purus rutrum lobortis. Donec vitae odio
+              quis nisl dapibus malesuada. Nullam ac aliquet velit. Aliquam
+              vulputate velit imperdiet dolor tempor tristique.
+            </p>
+
+            <div class="social">
+              <i class="fab fa-facebook-f"></i>
+              <i class="fab fa-twitter"></i>
+              <i class="fab fa-instagram"></i>
+              <i class="fab fa-linkedin-in"></i>
+            </div>
+          </div>
+
+          <!-- RIGHT LINKS -->
+          <div class="footer-links">
+            <ul>
+              <li>About us</li>
+              <li>Services</li>
+              <li>Blog</li>
+              <li>Contact us</li>
+            </ul>
+
+            <ul>
+              <li>Support</li>
+              <li>Knowledge base</li>
+              <li>Live chat</li>
+            </ul>
+
+            <ul>
+              <li>Jobs</li>
+              <li>Our team</li>
+              <li>Leadership</li>
+              <li>Privacy Policy</li>
+            </ul>
+
+            <ul>
+              <li>Nordic Chair</li>
+              <li>Kruzo Aero</li>
+              <li>Ergonomic Chair</li>
+            </ul>
+          </div>
+
+          <!-- IMAGE -->
+          <div class="footer-image">
+            <img src="/large project/image/sofa.png" alt="Chair" />
+          </div>
+        </div>
+
+        <!-- BOTTOM -->
+        <div class="footer-bottom">
+          <p>
+            Copyright ©2025. All Rights Reserved. — Designed with love by
+            Untree.co
+          </p>
+          <div class="bottom-links">
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Privacy Policy</a>
+          </div>
+        </div>
+      </footer>
+    </section>
+  </body>
+</html>

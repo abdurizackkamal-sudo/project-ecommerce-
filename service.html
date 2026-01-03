@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <title>Home</title>
+    <style>
+        html, body{
+        overflow-x: hidden;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        color: #fff;
+      }
+
+      .wrapper {
+        background: #3b5d50;
+      }
+      .head {
+        width: 80%;
+        margin: auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 50px 20px;
+      }
+      h1 {
+        font-size: 40px;
+      }
+      nav {
+        font-size: 25px;
+      }
+      nav a {
+        margin-left: 35px;
+        text-decoration: none;
+        position: relative;
+        color: #fff;
+        font-weight: 500;
+      }
+      .active::after {
+        content: "";
+        background-color: chocolate;
+        width: 60px;
+        height: 5px;
+        position: absolute;
+        top: 82px;
+        right: 976px;
+      }
+      .image img {
+        width: 38px;
+      }
+
+      /* hero */
+
+      .main {
+        width: 80%;
+        margin: 70px auto;
+        display: grid;
+        grid-template-columns: repeat(2, 2fr);
+      }
+      .left {
+        padding: 20px 40px;
+      }
+      .left h1 {
+        font-size: 50px;
+        margin-bottom: 30px;
+      }
+      .left p {
+        font-size: 18px;
+        color: rgb(224, 211, 211);
+        margin-bottom: 25px;
+      }
+      .buttons {
+        display: flex;
+        gap: 20px;
+      }
+
+      .btn {
+        padding: 14px 28px;
+        border-radius: 15px;
+        font-weight: 600;
+        margin-top: 20px;
+        gap: 20px;
+      }
+
+      .primary {
+        background: #f9bf29;
+        border: none;
+        color: white;
+      }
+
+      .outline {
+        background-color: rgb(64, 162, 64);
+        border: 2px solid #0f172a;
+        background: none;
+      }
+      .right {
+        /* position: absolute; */
+        right: 0;
+        top: 100px;
+        /* padding: 60px 0px 0px 0px; */
+      }
+      .right img {
+        width: 100%;
+      }
+
+      .features {
+        padding: 80px 0;
+        display: flex;
+        justify-content: center;
+      }
+
+      .container {
+        width: 80%;
+        margin: auto;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 50px 40px;
+        justify-items: center;
+      }
+
+      .feature {
+        text-align: left;
+      }
+
+      .icon {
+        width: 42px;
+        height: 42px;
+        background: #dde3df;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 18px;
+        margin-bottom: 15px;
+      }
+
+      .feature h4 {
+        font-size: 15px;
+        font-weight: 600;
+        margin-bottom: 10px;
+        color: #000;
+      }
+
+      .feature p {
+        font-size: 13px;
+        color: #6f6f6f;
+        line-height: 1.6;
+      }
+
+      .craft {
+        display: flex;
+        width: 80%;
+        margin: auto;
+        padding: 40px 0px;
+      }
+      .sub-txt {
+        color: #0f172a;
+        width: 25%;
+        padding: 20px 10px;
+      }
+      .sub-txt h1 {
+        font-size: 50px;
+        margin-bottom: 15px;
+      }
+      .sub-txt p {
+        font-size: 20px;
+        margin-bottom: 20px;
+        color: gray;
+        line-height: 1.6;
+      }
+      .right-img {
+        width: 75%;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        padding: 20px 10;
+        color: #0f172a;
+        text-align: center;
+      }
+      img {
+        width: 100%;
+      }
+      .right-img p {
+        font-size: 25px;
+        color: black;
+        font-weight: 600;
+        margin-bottom: 20px;
+      }
+      .right-img span {
+        font-size: 25px;
+        color: black;
+        font-weight: 600;
+      }
+      .sub-txt button {
+        background-color: #0f172a;
+        color: #fff;
+        border-radius: 15px;
+        padding: 15px 20px;
+        border: none;
+        font-weight: 600;
+        font-size: 20px;
+      }
+      .why-choose {
+        padding: 80px 0;
+      }
+
+      .container {
+        width: 90%;
+        margin: auto;
+        display: grid;
+        grid-template-columns: 1.1fr 1fr;
+        gap: 60px;
+        align-items: center;
+      }
+
+      /* LEFT */
+      .left h2 {
+        font-size: 38px;
+        font-weight: 600;
+        margin-bottom: 15px;
+        color: #111;
+      }
+
+      .intro {
+        color: #666;
+        max-width: 520px;
+        line-height: 1.6;
+        margin-bottom: 50px;
+      }
+
+      .features {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+      }
+
+      .feature h4 {
+        margin: 15px 0 10px;
+        font-size: 16px;
+        color: #111;
+        font-weight: 600;
+      }
+
+      .feature p {
+        font-size: 14px;
+        color: #777474;
+        line-height: 1.6;
+      }
+
+      .icon {
+        width: 48px;
+        height: 48px;
+        background: #646565;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .icon svg {
+        width: 22px;
+        height: 22px;
+      }
+
+      .animation {
+        padding: 50px;
+        color: #0f172a;
+      }
+      .animation .container {
+        width: 80%;
+        margin: auto;
+        padding: 0px 20px;
+        margin-left: 25%;
+      }
+      .text-box {
+        max-width: 600px;
+        margin: auto;
+        padding: 30px;
+        text-align: center;
+        font-family: sans-serif;
+      }
+
+      .text-box h2 {
+        text-transform: uppercase;
+        font-size: 24px;
+        margin-bottom: 15px;
+      }
+
+      .text-box p {
+        font-size: 16px;
+        line-height: 1.6;
+        color: #444;
+      }
+
+      .profile {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        margin-top: 30px;
+        flex-direction: column;
+      }
+
+      .profile img {
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 2px solid #ccc;
+      }
+
+      .profile h4 {
+        margin: 0;
+        font-size: 18px;
+        color: #222;
+        text-transform: capitalize;
+      }
+
+      .profile p {
+        margin: 0;
+        font-size: 14px;
+        color: #888;
+      }
+
+      .color {
+        background-color: #f5f5f5;
+      }
+      /* footer */
+      .footer {
+        padding: 80px 100px 30px;
+        width: 80%;
+        margin: 50px 0px auto;
+        position: relative;
+      }
+
+      /* TOP SECTION */
+      .footer-top {
+        display: grid;
+        grid-template-columns: 2fr 2fr 1fr;
+        gap: 60px;
+        align-items: start;
+      }
+
+      /* LEFT */
+      .newsletter span {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: #2f5d50;
+        font-weight: 500;
+        margin-bottom: 15px;
+      }
+
+      .newsletter-form {
+        display: flex;
+        gap: 12px;
+      }
+
+      .newsletter-form input {
+        padding: 14px;
+        border-radius: 10px;
+        border: 1px solid #ddd;
+        width: 200px;
+      }
+
+      .newsletter-form button {
+        background: #2f5d50;
+        border: none;
+        color: white;
+        padding: 14px 18px;
+        border-radius: 10px;
+        cursor: pointer;
+      }
+
+      .logo {
+        font-size: 36px;
+        margin-top: 40px;
+        color: #2f5d50;
+      }
+
+      .logo span {
+        color: #f9bf29;
+      }
+
+      .desc {
+        max-width: 420px;
+        margin: 20px 0;
+        line-height: 1.8;
+        color: #666;
+      }
+
+      .social {
+        display: flex;
+        gap: 12px;
+      }
+
+      .social i {
+        background: #e6ebe8;
+        padding: 12px;
+        border-radius: 50%;
+        color: #2f5d50;
+        cursor: pointer;
+      }
+
+      /* LINKS */
+      .footer-links {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 40px;
+      }
+
+      .footer-links ul {
+        list-style: none;
+      }
+
+      .footer-links li {
+        margin-bottom: 12px;
+        color: #444;
+        cursor: pointer;
+      }
+
+      /* IMAGE */
+      .footer-image img {
+        width: 100%;
+        max-width: 320px;
+        position: absolute;
+        top: 0;
+      }
+
+      /* BOTTOM */
+      .footer-bottom {
+        border-top: 1px solid #ddd;
+        margin-top: 60px;
+        padding-top: 20px;
+        display: flex;
+        justify-content: space-between;
+        color: #777;
+        font-size: 14px;
+      }
+
+      .bottom-links a {
+        margin-left: 20px;
+        text-decoration: none;
+        color: #777;
+      }
+
+      @media (max-width: 768px) {
+        /* HEADER */
+        .head {
+          flex-direction: column;
+          gap: 20px;
+          text-align: center;
+        }
+
+        nav a {
+          margin: 10px;
+          display: inline-block;
+        }
+
+        /* HERO */
+        .main {
+          grid-template-columns: 1fr;
+          width: 90%;
+          text-align: center;
+        }
+
+        .left {
+          padding: 20px;
+        }
+
+        .left h1 {
+          font-size: 32px;
+        }
+
+        .buttons {
+          justify-content: center;
+          flex-wrap: wrap;
+        }
+
+        /* FEATURES GRID (4 → 1) */
+        .container {
+          grid-template-columns: 1fr;
+          gap: 30px;
+        }
+
+        /* CRAFT SECTION */
+        .craft {
+          flex-direction: column;
+          width: 90%;
+        }
+
+        .sub-txt,
+        .right-img {
+          width: 100%;
+          text-align: center;
+        }
+
+        .right-img {
+          grid-template-columns: 1fr;
+        }
+
+        .sub-txt h1 {
+          font-size: 32px;
+        }
+
+        /* ANIMATION */
+        .animation .container {
+          margin-left: 0;
+          width: 100%;
+        }
+
+        .text-box {
+          padding: 20px 10px;
+        }
+
+        /* FOOTER */
+        .footer {
+          width: 100%;
+          padding: 40px 20px;
+        }
+
+        .footer-top {
+          grid-template-columns: 1fr;
+        }
+
+        .footer-links {
+          grid-template-columns: repeat(2, 1fr);
+        }
+
+        .footer-image img {
+          position: static;
+          margin-top: 30px;
+        }
+
+        .footer-bottom {
+          flex-direction: column;
+          gap: 15px;
+          text-align: center;
+        }
+      }
+      @media (min-width: 769px) and (max-width: 1024px) {
+        .container {
+          grid-template-columns: repeat(2, 1fr);
+        }
+
+        .right-img {
+          grid-template-columns: repeat(2, 1fr);
+        }
+
+        .footer-top {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrapper">
+      <header class="head">
+        <h1>furni.</h1>
+        <nav>
+          <a class="active" href="#">Home</a>
+          <a href="shop.html">shop</a>
+          <a href="about.html">About us</a>
+          <a href="service.html">Services</a>
+        </nav>
+        <div class="image">
+          <img
+            src="https://cdn-icons-png.flaticon.com/128/15494/15494722.png"
+            alt=""
+          />
+          <img
+            src="https://cdn-icons-png.flaticon.com/128/3144/3144456.png"
+            alt=""
+          />
+        </div>
+      </header>
+
+      <!-- hero -->
+
+      <section class="con">
+        <div class="main">
+          <div class="left">
+            <h1>Services</h1>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi
+              alias, odit asperiores modi ea aspernatur quo illo aperiam itaque
+              cumque placeat doloribus accusantium laboriosam blanditiis quis
+              soluta, iste recusandae quaerat!
+            </p>
+
+            <div class="button">
+              <button class="btn primary">Shop Now</button>
+              <button class="btn outline">Explore</button>
+            </div>
+          </div>
+
+          <div class="right">
+            <img src="/large project/image/couch.png" alt="" />
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="features">
+      <div class="container">
+        <!-- item -->
+        <div class="feature">
+          <div class="icon">🚚</div>
+          <h4>Fast & Free Shipping</h4>
+          <p>
+            Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet
+            velit. Aliquam vulputate.
+          </p>
+        </div>
+
+        <div class="feature">
+          <div class="icon">🛍️</div>
+          <h4>Easy to Shop</h4>
+          <p>
+            Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet
+            velit. Aliquam vulputate.
+          </p>
+        </div>
+
+        <div class="feature">
+          <div class="icon">🎧</div>
+          <h4>24/7 Support</h4>
+          <p>
+            Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet
+            velit. Aliquam vulputate.
+          </p>
+        </div>
+
+        <div class="feature">
+          <div class="icon">🔄</div>
+          <h4>Hassle Free Returns</h4>
+          <p>
+            Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet
+            velit. Aliquam vulputate.
+          </p>
+        </div>
+
+        <!-- row 2 (same) -->
+        <div class="feature">
+          <div class="icon">🚚</div>
+          <h4>Fast & Free Shipping</h4>
+          <p>
+            Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet
+            velit. Aliquam vulputate.
+          </p>
+        </div>
+
+        <div class="feature">
+          <div class="icon">🛍️</div>
+          <h4>Easy to Shop</h4>
+          <p>
+            Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet
+            velit. Aliquam vulputate.
+          </p>
+        </div>
+
+        <div class="feature">
+          <div class="icon">🎧</div>
+          <h4>24/7 Support</h4>
+          <p>
+            Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet
+            velit. Aliquam vulputate.
+          </p>
+        </div>
+
+        <div class="feature">
+          <div class="icon">🔄</div>
+          <h4>Hassle Free Returns</h4>
+          <p>
+            Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet
+            velit. Aliquam vulputate.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="craft">
+      <div class="sub-txt">
+        <h1>crafted with excellent material</h1>
+        <p>
+          Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet velit.
+          Aliquam vulputate velit imperdiet dolor tempor tristique.
+        </p>
+        <button>Explore</button>
+      </div>
+      <div class="right-img">
+        <div class="img1">
+          <img src="/large project/image/product-1.png" alt="" />
+          <p>nordic chair</p>
+          <span>$60.00</span>
+        </div>
+        <div class="img1">
+          <img src="/large project/image/product-2.png" alt="" />
+          <p>nordic chair</p>
+          <span>$80.00</span>
+        </div>
+        <div class="img1">
+          <img src="/large project/image/product-3.png" alt="" />
+          <p>nordic chair</p>
+          <span>$40.50</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- animatoin -->
+    <section class="animation">
+      <div class="container">
+        <div class="text-box">
+          <h2>testimonials</h2>
+          <p>
+            “Donec facilisis quam ut purus rutrum lobortis. Donec vitae odio
+            quis nisl dapibus malesuada. Nullam ac aliquet velit. Aliquam
+            vulputate velit imperdiet dolor tempor tristique. Pellentesque
+            habitant morbi tristique senectus et netus et malesuada fames ac
+            turpis egestas. Integer convallis volutpat dui quis scelerisque.”
+          </p>
+
+          <div class="profile">
+            <img src="/large project/image/person-1.png" alt="" />
+            <h4>maria jones</h4>
+            <p>CEO, Co-Founder, XYZ Inc.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- footer -->
+    <section class="color">
+      <footer class="footer">
+        <!-- TOP -->
+        <div class="footer-top">
+          <!-- LEFT -->
+          <div class="footer-left">
+            <div class="newsletter">
+              <span
+                ><i class="fa-regular fa-envelope"></i> Subscribe to
+                Newsletter</span
+              >
+              <div class="newsletter-form">
+                <input type="text" placeholder="Enter your name" />
+                <input type="email" placeholder="Enter your email" />
+                <button><i class="fa-solid fa-paper-plane"></i></button>
+              </div>
+            </div>
+
+            <h2 class="logo">Furni<span>.</span></h2>
+
+            <p class="desc">
+              Donec facilisis quam ut purus rutrum lobortis. Donec vitae odio
+              quis nisl dapibus malesuada. Nullam ac aliquet velit. Aliquam
+              vulputate velit imperdiet dolor tempor tristique.
+            </p>
+
+            <div class="social">
+              <i class="fab fa-facebook-f"></i>
+              <i class="fab fa-twitter"></i>
+              <i class="fab fa-instagram"></i>
+              <i class="fab fa-linkedin-in"></i>
+            </div>
+          </div>
+
+          <!-- RIGHT LINKS -->
+          <div class="footer-links">
+            <ul>
+              <li>About us</li>
+              <li>Services</li>
+              <li>Blog</li>
+              <li>Contact us</li>
+            </ul>
+
+            <ul>
+              <li>Support</li>
+              <li>Knowledge base</li>
+              <li>Live chat</li>
+            </ul>
+
+            <ul>
+              <li>Jobs</li>
+              <li>Our team</li>
+              <li>Leadership</li>
+              <li>Privacy Policy</li>
+            </ul>
+
+            <ul>
+              <li>Nordic Chair</li>
+              <li>Kruzo Aero</li>
+              <li>Ergonomic Chair</li>
+            </ul>
+          </div>
+
+          <!-- IMAGE -->
+          <div class="footer-image">
+            <img src="/large project/image/sofa.png" alt="Chair" />
+          </div>
+        </div>
+
+        <!-- BOTTOM -->
+        <div class="footer-bottom">
+          <p>
+            Copyright ©2025. All Rights Reserved. — Designed with love by
+            Untree.co
+          </p>
+          <div class="bottom-links">
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Privacy Policy</a>
+          </div>
+        </div>
+      </footer>
+    </section>
+  </body>
+</html>
